@@ -11,7 +11,7 @@ public class main extends JFrame {
         setLocationRelativeTo(null);
 
         JPanel mainPanel = setPanel(true);
-        JPanel linePanel = new LinePanel(80, 100, 600, 700, Color.BLUE);
+        JPanel linePanel = new LinePanel(80, 100,799, 788, Color.BLUE);
         setPanel(linePanel, false);
         JPanel circlePanel = new CirclePanel(400, 400, 300, Color.MAGENTA);
         setPanel(circlePanel, false);

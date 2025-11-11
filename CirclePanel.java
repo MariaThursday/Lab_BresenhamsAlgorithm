@@ -72,8 +72,9 @@ public class CirclePanel extends pixelPanel {
     public void mousePressed(MouseEvent e) {
         super.mousePressed(e);
         nullMatrix(start);
-        myCircle();
         repaint();
+        myCircle();
+
     }
 
 }
